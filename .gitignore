@@ -1,0 +1,9 @@
+# Your data: ratings, captures, exports and logs never go in the repo
+data/
+exports/
+*.log
+config.json
+tests/private-words.txt
+__pycache__/
+*.pyc
+.env

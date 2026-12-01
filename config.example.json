@@ -1,0 +1,13 @@
+{
+  "_note": "Copy to config.json and change what you need. Keys starting with _ are ignored.",
+  "app_name": "Log Pose Studio",
+  "host": "127.0.0.1",
+  "port": 8701,
+  "trusted_networks": ["127.0.0.0/8", "::1/128"],
+  "proxy_networks": [],
+  "harvest": true,
+  "buffer": 150,
+  "contact": "",
+  "timezone": "",
+  "theme_toggle": true
+}

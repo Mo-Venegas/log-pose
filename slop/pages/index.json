@@ -1,0 +1,242 @@
+[
+ {
+  "file": "ai-startup-1.html",
+  "family": "ai-startup",
+  "brand": "Pulseable",
+  "domain": "pulseable.io"
+ },
+ {
+  "file": "ai-startup-2.html",
+  "family": "ai-startup",
+  "brand": "Lumable",
+  "domain": "lumable.co"
+ },
+ {
+  "file": "ai-startup-3.html",
+  "family": "ai-startup",
+  "brand": "Astraable",
+  "domain": "astraable.io"
+ },
+ {
+  "file": "ai-startup-4.html",
+  "family": "ai-startup",
+  "brand": "Veloflow",
+  "domain": "veloflow.ai"
+ },
+ {
+  "file": "saas-1.html",
+  "family": "saas",
+  "brand": "Kineai",
+  "domain": "kineai.co"
+ },
+ {
+  "file": "saas-2.html",
+  "family": "saas",
+  "brand": "Nexai",
+  "domain": "nexai.ai"
+ },
+ {
+  "file": "saas-3.html",
+  "family": "saas",
+  "brand": "Oriify",
+  "domain": "oriify.co"
+ },
+ {
+  "file": "saas-4.html",
+  "family": "saas",
+  "brand": "Synable",
+  "domain": "synable.co"
+ },
+ {
+  "file": "dashboard-1.html",
+  "family": "dashboard",
+  "brand": "Flowly",
+  "domain": "flowly.ai"
+ },
+ {
+  "file": "dashboard-2.html",
+  "family": "dashboard",
+  "brand": "Orily",
+  "domain": "orily.ai"
+ },
+ {
+  "file": "dashboard-3.html",
+  "family": "dashboard",
+  "brand": "Vertsync",
+  "domain": "vertsync.app"
+ },
+ {
+  "file": "dashboard-4.html",
+  "family": "dashboard",
+  "brand": "Vertex",
+  "domain": "vertex.ai"
+ },
+ {
+  "file": "pricing-1.html",
+  "family": "pricing",
+  "brand": "Vertio",
+  "domain": "vertio.io"
+ },
+ {
+  "file": "pricing-2.html",
+  "family": "pricing",
+  "brand": "Astrawave",
+  "domain": "astrawave.co"
+ },
+ {
+  "file": "pricing-3.html",
+  "family": "pricing",
+  "brand": "Novasync",
+  "domain": "novasync.io"
+ },
+ {
+  "file": "pricing-4.html",
+  "family": "pricing",
+  "brand": "Kinewave",
+  "domain": "kinewave.ai"
+ },
+ {
+  "file": "settings-1.html",
+  "family": "settings",
+  "brand": "Kineflow",
+  "domain": "kineflow.co"
+ },
+ {
+  "file": "settings-2.html",
+  "family": "settings",
+  "brand": "Hyperable",
+  "domain": "hyperable.so"
+ },
+ {
+  "file": "settings-3.html",
+  "family": "settings",
+  "brand": "Pulseiq",
+  "domain": "pulseiq.app"
+ },
+ {
+  "file": "settings-4.html",
+  "family": "settings",
+  "brand": "Vertiq",
+  "domain": "vertiq.app"
+ },
+ {
+  "file": "portfolio-1.html",
+  "family": "portfolio",
+  "brand": "Nexbase",
+  "domain": "nexbase.co"
+ },
+ {
+  "file": "portfolio-2.html",
+  "family": "portfolio",
+  "brand": "Flowai",
+  "domain": "flowai.app"
+ },
+ {
+  "file": "portfolio-3.html",
+  "family": "portfolio",
+  "brand": "Vertly",
+  "domain": "vertly.ai"
+ },
+ {
+  "file": "portfolio-4.html",
+  "family": "portfolio",
+  "brand": "Novaai",
+  "domain": "novaai.co"
+ },
+ {
+  "file": "waitlist-1.html",
+  "family": "waitlist",
+  "brand": "Velobase",
+  "domain": "velobase.io"
+ },
+ {
+  "file": "waitlist-2.html",
+  "family": "waitlist",
+  "brand": "Kinesync",
+  "domain": "kinesync.ai"
+ },
+ {
+  "file": "waitlist-3.html",
+  "family": "waitlist",
+  "brand": "Flowsync",
+  "domain": "flowsync.co"
+ },
+ {
+  "file": "waitlist-4.html",
+  "family": "waitlist",
+  "brand": "Synwave",
+  "domain": "synwave.so"
+ },
+ {
+  "file": "mobile-1.html",
+  "family": "mobile",
+  "brand": "Zenio",
+  "domain": "zenio.so"
+ },
+ {
+  "file": "mobile-2.html",
+  "family": "mobile",
+  "brand": "Kinehub",
+  "domain": "kinehub.co"
+ },
+ {
+  "file": "mobile-3.html",
+  "family": "mobile",
+  "brand": "Pulsehub",
+  "domain": "pulsehub.app"
+ },
+ {
+  "file": "mobile-4.html",
+  "family": "mobile",
+  "brand": "Orimind",
+  "domain": "orimind.co"
+ },
+ {
+  "file": "fintech-1.html",
+  "family": "fintech",
+  "brand": "Vertio",
+  "domain": "vertio.ai"
+ },
+ {
+  "file": "fintech-2.html",
+  "family": "fintech",
+  "brand": "Nexbase",
+  "domain": "nexbase.so"
+ },
+ {
+  "file": "fintech-3.html",
+  "family": "fintech",
+  "brand": "Pulseable",
+  "domain": "pulseable.ai"
+ },
+ {
+  "file": "fintech-4.html",
+  "family": "fintech",
+  "brand": "Nexly",
+  "domain": "nexly.ai"
+ },
+ {
+  "file": "course-1.html",
+  "family": "course",
+  "brand": "Zenwave",
+  "domain": "zenwave.ai"
+ },
+ {
+  "file": "course-2.html",
+  "family": "course",
+  "brand": "Synly",
+  "domain": "synly.io"
+ },
+ {
+  "file": "course-3.html",
+  "family": "course",
+  "brand": "Pulseai",
+  "domain": "pulseai.app"
+ },
+ {
+  "file": "course-4.html",
+  "family": "course",
+  "brand": "Velosync",
+  "domain": "velosync.co"
+ }
+]

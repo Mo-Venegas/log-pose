@@ -1,0 +1,14 @@
+{
+  "name": "Log Pose Studio",
+  "short_name": "Log Pose",
+  "description": "A design taste compass: rate real designs, mark what you like, export your taste.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b1816",
+  "theme_color": "#1b1816",
+  "icons": [
+    {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/static/logpose.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
